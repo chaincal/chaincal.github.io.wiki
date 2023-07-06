@@ -1,10 +1,15 @@
 ### 關於ChainCal鏈上影響力系統
 
 使用本軟體需要具備乙太坊區塊鏈的知識或經有經驗的人指導使用。   
-如需瞭解乙太坊基礎知識請閱讀以下文獻。   
+如需瞭解乙太坊基礎知識請閱讀以下文獻,。   
+* [乙太坊學習中心](https://ethereum.org/zh/learn/)   
+* [乙太坊事件工作機制](https://cloud.tencent.com/developer/article/1917644)     
+* [幣安智慧鏈瀏覽器](https://bscscan.com/)   
+* [如何購買BNB](https://www.binance.com/zh-CN/how-to-buy/bnb)     
+* [發行自己的代幣](https://academy.binance.com/zh/articles/how-to-create-your-own-cryptocurrency)    
 
-[乙太坊學習中心](https://ethereum.org/zh/learn/)
-由於本系統是採用區塊鏈事件跟踪完成資料統計，您可以額外瞭解乙太坊事件工作機制。 
+
+
 
 1.影響力查詢系統，是可靈活配置用於監聽基於BSC區塊鍊網絡數據的計算工具。  
 
