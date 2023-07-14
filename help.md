@@ -15,7 +15,7 @@
 * [如何使用metamask錢包](https://support.metamask.io/hc/zh-cn/articles/360015489531-%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8-MetaMask)     
 * [如何購買BNB](https://www.binance.com/zh-CN/how-to-buy/bnb)     
 * [發行自己的代幣](https://academy.binance.com/zh/articles/how-to-create-your-own-cryptocurrency)     
-* [如何使用去中心化交易所](https://docs.pancakeswap.finance/v/chinese/master/get-started
+* [如何使用去中心化交易所](https://docs.pancakeswap.finance/v/chinese/master/get-started)     
 
 1.影響力查詢系統，是可靈活配置用於監聽基於BSC區塊鍊網絡數據的計算工具。  
 
