@@ -12,7 +12,7 @@
 * [乙太坊學習中心](https://ethereum.org/zh/learn/)   
 * [乙太坊事件工作機制](https://cloud.tencent.com/developer/article/1917644)     
 * [幣安智慧鏈瀏覽器](https://bscscan.com/)   
-* [如何使用metamask錢包](https://support.metamask.io/hc/zh-cn/articles/360015489531-%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8-MetaMask)     
+* [如何使用metamask錢包](https://support.metamask.io/zh-cn/start/)     
 * [如何購買BNB](https://www.binance.com/zh-CN/how-to-buy/bnb)     
 * [發行自己的代幣](https://academy.binance.com/zh/articles/how-to-create-your-own-cryptocurrency)     
 * [如何使用去中心化交易所](https://docs.pancakeswap.finance/v/chinese/master/get-started)     
@@ -41,7 +41,7 @@
 但是B在轉賬給C時，C不在屬於A的影響地址。
   *  當前業績：指本地址在某日內產生的影響力值。
   *  推薦業績：指所有影響地址，在某日產生的業績之和。
-  *  **X影響力指標**  
+  *  **T影響力指標**  
 
      指標計算公式為:`T=(當前業績/(當前業績+推薦業績)+1)*推薦業績`    
      舉例:
